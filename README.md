@@ -1,4 +1,4 @@
-# Strategos Bot — PC host
+# Strategos Bot — Travian bot for private servers (Android + Windows host)
 
 Public downloads for the **Windows host** of Strategos Bot: it keeps your accounts running around
 the clock on a PC, so your phone does not have to stay awake for it.
@@ -9,9 +9,9 @@ the clock on a PC, so your phone does not have to stay awake for it.
 
 ## What this is
 
-Strategos Bot automates repetitive account management on **private game servers** — build queues,
-farm lists, hero handling, trade routes, and multi-account switching — with a free 30-day Pro
-trial and no card required.
+Strategos Bot is an automation app for **private Travian servers**: auto builder (build queues), auto
+farm lists, auto evade, hero handling, trade routes and multi-account switching, with a free plan and
+a 30-day Pro trial, no card required.
 
 It runs in two places, and they work together:
 
@@ -51,6 +51,7 @@ Issues and questions are handled on Discord, linked from the site.
 ## Links
 
 - Website — <https://strategosbot.win>
+- What it automates — <https://strategosbot.win/travian-private-server-automation>
 - Features guide — <https://strategosbot.win/features-guide>
 - Running it 24/7 on a PC — <https://strategosbot.win/pc-guide>
 - FAQ — <https://strategosbot.win/faq>
