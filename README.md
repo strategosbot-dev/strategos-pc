@@ -1,7 +1,7 @@
-# Strategos Bot — Travian bot for private servers (Android + Windows host)
+# Strategos Bot — Travian bot for private servers (Android + Windows)
 
-Public downloads for the **Windows host** of Strategos Bot: it keeps your accounts running around
-the clock on a PC, so your phone does not have to stay awake for it.
+Public downloads of **Strategos Bot for Windows**: the full bot in its own window, with the same screens
+and features as the Android app. Every version comes out for Android and Windows together.
 
 **→ [strategosbot.win](https://strategosbot.win)** · [Download](https://strategosbot.win/download/) · [Scarica (IT)](https://strategosbot.win/it/download/)
 
@@ -13,14 +13,17 @@ Strategos Bot is an automation app for **private Travian servers**: auto builder
 farm lists, auto evade, hero handling, trade routes and multi-account switching, with a free plan and
 a 30-day Pro trial, no card required.
 
-It runs in two places, and they work together:
+It runs on Android and on Windows. Use one, or both together:
 
 | | Where it runs | What it is for |
 |---|---|---|
-| **Android app** | Your phone | Full bot + control panel. Up to 5 accounts. Android 8.0+ |
-| **Windows host** *(this repo)* | Your PC | Keeps accounts running 24/7 without draining the phone. You still drive it from the Android app |
+| **Android app** | Your phone | The full bot, and the remote control for the PC. Android 8.0+ |
+| **Windows program** *(this repo)* | Your PC | The full bot, 24/7, no phone or emulator needed. Windows 10/11 |
 
-The PC host needs **no Java**, installs **without administrator rights**, and works on Windows
+Enter the **same redeem code** on both and the accounts running on the PC show up in the Android app by
+themselves: start them, stop them and change their settings from anywhere.
+
+The Windows program needs **no Java**, installs **without administrator rights**, and works on Windows
 10 and 11.
 
 ## Download
